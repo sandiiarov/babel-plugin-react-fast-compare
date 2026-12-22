@@ -13,7 +13,7 @@
     "url": "git+https://github.com/sandiiarov/babel-plugin-react-fast-compare.git"
   },
   "author": "Alex Sandiiarov <sandiyarov@gmail.com>",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@babel/cli": "^7.1.2",
     "@babel/core": "^7.1.2",
